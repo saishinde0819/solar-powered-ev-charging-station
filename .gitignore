@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+*.log
+__pycache__/
+.DS_Store
+*.csv

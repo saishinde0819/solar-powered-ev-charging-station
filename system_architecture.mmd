@@ -1,0 +1,9 @@
+flowchart TD
+    PV[Solar Panel - Low Voltage Lab Source] --> CONV[Rated DC-DC / Charge Controller]
+    CONV --> LOAD[Protected Low-Voltage Battery / Test Load]
+    PV --> VS[Voltage Sensor]
+    CONV --> CS[Current Sensor]
+    VS --> MCU[Arduino Nano]
+    CS --> MCU
+    MCU --> UART[Serial Telemetry]
+    MCU -. optional verified lab signal .-> PWM[Low-Voltage PWM Interface]
